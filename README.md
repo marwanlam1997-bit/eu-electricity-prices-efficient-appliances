@@ -11,15 +11,15 @@ Open data maintained by **[EarlyDex](https://earlydex.com/)**, updated monthly. 
 
 - `data/electricity_prices_eu.csv`: average household electricity price in the 27 EU countries
   (€/kWh, all taxes included, Eurostat 2026-S1).
-- `data/efficient_appliances.csv`: 4,148 fridge-freezers, refrigerators, washing machines, heat-pump
+- `data/efficient_appliances.csv`: 4,215 fridge-freezers, refrigerators, washing machines, heat-pump
   tumble dryers and dishwashers from the official EU energy label database (EPREL), ranked by energy efficiency index, with
   the annual electricity cost in Germany and France.
 - `data/report_2026_cost_by_country.csv` and `data/report_2026_models_by_class.csv`: the tables of the
-  [EarlyDex report 2026](https://earlydex.com/fr/rapport-electromenager-electricite-ue/) (all 43,208 washing
+  [EarlyDex report 2026](https://earlydex.com/fr/rapport-electromenager-electricite-ue/) (all 43,680 washing
   machines, dishwashers and tumble dryers registered in EPREL: share of each energy class and technology, same-size
   medians, and the yearly cost of three typical appliances in each EU country).
 
-Last update: 2026-11-02.
+Last update: 2026-12-01.
 
 ## Quick start
 
